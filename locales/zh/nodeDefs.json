@@ -53,5 +53,14 @@
   "DaSiWa_NodeStatusSwitch.inputs.action.options.mute": "静音",
   "DaSiWa_NodeStatusSwitch.inputs.action.options.bypass": "绕过",
   "DaSiWa_NodeStatusSwitch.inputs.trigger_on.options['true → active']": "真 → 激活",
-  "DaSiWa_NodeStatusSwitch.inputs.trigger_on.options['false → active']": "假 → 激活"
+  "DaSiWa_NodeStatusSwitch.inputs.trigger_on.options['false → active']": "假 → 激活",
+
+  "DaSiWa_RelayVSRMemorySaver": "DaSiWa RelayVSR 分块显存优化",
+  "DaSiWaH3HiResRegenerate": "MiniMaxH3 • 高分辨率重生成",
+  "DaSiWaH3DeropePrepare": "MiniMaxH3 • 去抖帧准备",
+  "DaSiWaH3DeropeRecover": "MiniMaxH3 • 去抖帧还原",
+  "DaSiWaLTXContinuityPrepare": "LTX 连续性 • 准备",
+  "DaSiWaLTXContinuityAppend": "LTX 连续性 • 追加并分段",
+  "DaSiWaLTXContinuityPublish": "LTX 连续性 • 发布导出",
+  "DaSiWaLTXDirector": "DaSiWa LTX 导演"
 }
